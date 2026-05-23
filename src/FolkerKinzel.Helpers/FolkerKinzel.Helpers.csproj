@@ -10,7 +10,7 @@
     <PackageId>FolkerKinzel.Helpers</PackageId>
     <Product>FolkerKinzel.Helpers</Product>
     <Version>1.1.1</Version>
-    <FileVersion>1.1.1.8</FileVersion>
+    <FileVersion>1.1.1.10</FileVersion>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
     <PackageReleaseNotes>https://github.com/FolkerKinzel/Helpers/releases/tag/v1.1.1</PackageReleaseNotes>
     <PackageTags>C#</PackageTags>
@@ -51,7 +51,7 @@
     <NoWarn>$(NoWarn);8600;8601;8602;8603;8604;8618</NoWarn>
   </PropertyGroup>
   <ItemGroup>
-    <None Include="..\..\..\..\Nuget-Logo\Logo.png">
+    <None Include="Logo.png">
       <Pack>True</Pack>
       <PackagePath></PackagePath>
     </None>
