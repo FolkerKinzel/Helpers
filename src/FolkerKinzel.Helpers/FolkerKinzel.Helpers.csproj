@@ -9,10 +9,10 @@
     <!-- .nuget-Package: -->
     <PackageId>FolkerKinzel.Helpers</PackageId>
     <Product>FolkerKinzel.Helpers</Product>
-    <Version>1.1.1</Version>
-    <FileVersion>1.1.1.10</FileVersion>
+    <Version>1.1.2</Version>
+    <FileVersion>1.1.2.3</FileVersion>
     <AssemblyVersion>1.0.0.0</AssemblyVersion>
-    <PackageReleaseNotes>https://github.com/FolkerKinzel/Helpers/releases/tag/v1.1.1</PackageReleaseNotes>
+    <PackageReleaseNotes>https://github.com/FolkerKinzel/Helpers/releases/tag/v1.1.2</PackageReleaseNotes>
     <PackageTags>C#</PackageTags>
     <Description>C# library containing helper classes and polyfills</Description>
     <Authors>Folker Kinzel</Authors>
@@ -26,6 +26,7 @@
     <PackageProjectUrl>https://github.com/FolkerKinzel/CsvTools</PackageProjectUrl>
     <PackageIconUrl />
     <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)'=='Release'">
     <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
@@ -61,7 +62,7 @@
     </None>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.103">
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.300">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
